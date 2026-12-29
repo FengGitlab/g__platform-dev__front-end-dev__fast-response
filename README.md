@@ -1,10 +1,8 @@
-# fast-response
+# 快速响应系统前端（2021 独立软件版）
 
-- 来源：`Web.zip` → `FRONTEND/fast-response`
-- 类型：前端/Web 工程
-- 目标仓库：`g__platform-dev__front-end-dev__fast-response`
-- 归档时间：2026-12-29 22:02:40
-- 提交方式：按压缩包终态一次性归档
-
-## 排除项
-`.svn/`（SVN 工作副本元数据，另见提交历史说明）、`node_modules/`、`target/`、`*.class`、`*.pyc`、`*.log`、IDE 配置目录。
+- 来源：`N:\L盘备份\3-备份-TODO\chensc\2021\快速响应软件\前端\fast-response.zip`
+- 类型：前端 Vue CLI 2 + Element-UI（XML 页面录入、网络退役表单、分页与提示组件）
+- 归档时间：2026-12-29 23:44:13
+- 提交方式：在基线 `8c76d40363`（master）上新建 `dev-own-1.0.0`，仅为本压缩包终态快照，既有 `master` 未改动。
+- 历史比对：22 个文件路径与 `master` 完全一致，其中 9 个内容相同（40.91%），13 个为不同版本内容，故独立建分支保存。
+- 安全处置：未发现明文凭据；排除 `.git/`、`.idea/`、`node_modules/`、`dist/`。
